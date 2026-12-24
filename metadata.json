@@ -1,0 +1,6 @@
+{
+  "name": "EquiStroke AI — מערכת חיזוי סיכון לשבץ והוגנות אלגוריתמית",
+  "description": "מערכת תומכת החלטה קלינית לחיזוי סיכון לאירוע מוחי (Stroke) עם ניתוח הטיות דמוגרפיות, השוואת 5 שיטות איזון והוגנות אלגוריתמית, שקיפות הסברית (Explainability) וייצוא מלא של תוצרי ההגשה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
